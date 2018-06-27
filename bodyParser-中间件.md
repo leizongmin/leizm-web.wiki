@@ -1,3 +1,5 @@
+## 基本用法
+
 内置的 `bodyParser` 中已经包含了解析常见 Content-Type 的中间件，其中包含：
 
 * `json` 解析 application/json，基于模块[body-parser](https://www.npmjs.com/package/body-parser)
@@ -32,6 +34,8 @@ app.use("/", async function (ctx) {
   ctx.end();
 });
 ```
+
+## 解析 multipart
 
 `bodyParser.multipart` 的初始化参数包含 `smallFileSize` 选项：
 
