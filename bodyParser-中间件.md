@@ -11,9 +11,9 @@
 以下为使用方法：
 
 ```typescript
-import { Connect, component } from "@leizm/web";
+import { Application, component } from "@leizm/web";
 
-const app = new Connect();
+const app = new Application();
 
 // 以下中间件基于 body-parser 模块实现
 // 初始化参数用法可以参考 https://www.npmjs.com/package/body-parser

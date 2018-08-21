@@ -9,9 +9,9 @@
 其基本用法如下：
 
 ```typescript
-import { Connect, component } from "@leizm/web";
+import { Application, component } from "@leizm/web";
 
-const app = new Connect();
+const app = new Application();
 // 需要注意的是，引入 session 中间件前必须引入 cookieParser 中间件
 app.use("/", component.cookieParser());
 app.use("/", component.session({
